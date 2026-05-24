@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BullayRide Ghana</title>
+  <link rel="stylesheet" href="ride.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">BullaytRide</div>
+
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#booking">Book Ride</a>
+      <a href="#services">Services</a>
+      <a href="#payments">Payments</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-btn">Download App</button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="badge">#1 Ride-Hailing App in Ghana</span>
+      <h1>Book Safe & Fast Rides Across Ghana</h1>
+      <p>
+        Ride smarter with BullaytRide. Real-time driver tracking,
+        instant booking, mobile money payments, and premium comfort.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn">Book a Ride</button>
+        <button class="secondary-btn">Become a Driver</button>
+      </div>
+
+      <div class="stats">
+        <div>
+          <h3>50K+</h3>
+          <p>Users</p>
+        </div>
+
+        <div>
+          <h3>5K+</h3>
+          <p>Drivers</p>
+        </div>
+
+        <div>
+          <h3>24/7</h3>
+          <p>Support</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-card" id="booking">
+      <h2>Request a Ride</h2>
+
+      <input type="text" id="pickup" placeholder="Pickup location" />
+      <input type="text" id="destination" placeholder="Destination" />
+
+      <select id="rideType">
+        <option value="Economy">Economy</option>
+        <option value="Comfort">Comfort</option>
+        <option value="Premium">Premium</option>
+        <option value="XL">XL</option>
+      </select>
+
+      <select id="paymentMethod">
+        <option value="MTN Mobile Money">MTN Mobile Money</option>
+        <option value="Telecel Cash">Telecel Cash</option>
+        <option value="AirtelTigo Money">AirtelTigo Money</option>
+        <option value="Visa Card">Visa Card</option>
+        <option value="Cash">Cash</option>
+      </select>
+
+      <button onclick="bookRide()" class="book-btn">Confirm Ride</button>
+
+      <div class="result-card" id="result"></div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="services">
+    <div class="section-title">
+      <h2>Why Choose BullayRide?</h2>
+      <p>Built for speed, safety, and comfort.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature-box">
+        <div class="icon">📍</div>
+        <h3>Live Tracking</h3>
+        <p>Track your driver in real-time from pickup to destination.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">💳</div>
+        <h3>Easy Payments</h3>
+        <p>Pay using MoMo, card, wallet, or cash instantly.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">🚗</div>
+        <h3>Premium Drivers</h3>
+        <p>Verified and trained drivers for your safety.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="icon">⚡</div>
+        <h3>Fast Pickup</h3>
+        <p>Nearby drivers respond within seconds.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT SECTION -->
+  <section class="payments" id="payments">
+    <div class="section-title light">
+      <h2>Flexible Payment Methods</h2>
+      <p>Choose your preferred payment option.</p>
+    </div>
+
+    <div class="payment-grid">
+      <div class="payment-card">
+        <h3>MTN MoMo</h3>
+        <p>Fast mobile money payments.</p>
+      </div>
+
+      <div class="payment-card">
+        <h3>Telecel Cash</h3>
+        <p>Secure digital wallet payments.</p>
+      </div>
+
+      <div class="payment-card">
+        <h3>Visa & Mastercard</h3>
+        <p>Pay securely with bank cards.</p>
+      </div>
+
+      <div class="payment-card">
+        <h3>Cash</h3>
+        <p>Pay the driver directly after trip.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Ready to Ride?</h2>
+    <p>Book affordable rides in seconds with BullayRide.</p>
+    <button>Get Started</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-content">
+      <div>
+        <h3>BullayRide Ghana</h3>
+        <p>Modern ride-hailing solution for Africa.</p>
+      </div>
+
+      <div>
+        <h4>Support</h4>
+        <p>support@bullayride.com</p>
+        <p>+233 25 695 6368</p>
+      </div>
+
+      <div>
+        <h4>Location</h4>
+        <p>Takoradi, Ghana</p>
+      </div>
+    </div>
+
+    <p class="copyright">© 2026 BullayRide. All rights reserved.</p>
+  </footer>
+
+  <script src="ride.js"></script>
+</body>
+</html>
